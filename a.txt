@@ -1,0 +1,6 @@
+{
+  "from": "KAFKA",
+  "to": "abhay.24305@knit.ac.in",
+  "subject": "welcome!",
+  "text": "Hello! This email was send via kafka"
+}
